@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Agent Research Papers
-### Automatically Updated on 2026.11.30
+### Automatically Updated on 2026.12.01
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -16,6 +16,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses**|Sohee Yang et.al.|[2611.37957](http://arxiv.org/abs/2611.37957)|null|
+|**2026-11-27**|**Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments**|Anqi Li et.al.|[2611.37955](http://arxiv.org/abs/2611.37955)|null|
+|**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Xiaoshen Han et.al.|[2611.37941](http://arxiv.org/abs/2611.37941)|null|
+|**2026-11-27**|**Bench the Weights: Can AI Agents Debug Neural Networks?**|Robin Faro et.al.|[2611.37936](http://arxiv.org/abs/2611.37936)|null|
+|**2026-11-27**|**EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents**|Xinyue Liang et.al.|[2611.37877](http://arxiv.org/abs/2611.37877)|null|
+|**2026-11-27**|**Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents**|Jean Martins et.al.|[2611.37761](http://arxiv.org/abs/2611.37761)|null|
+|**2026-11-27**|**RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation**|Haifeng Zhang et.al.|[2611.37700](http://arxiv.org/abs/2611.37700)|null|
+|**2026-11-27**|**The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars**|Holger Caesar et.al.|[2611.37689](http://arxiv.org/abs/2611.37689)|null|
+|**2026-11-27**|**ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory**|Kaili Wang et.al.|[2611.37679](http://arxiv.org/abs/2611.37679)|null|
+|**2026-11-27**|**Energy-Efficient Mobile Embodied Agent Network (MEAN) over Wireless Communications**|Zhicheng Liu et.al.|[2611.37675](http://arxiv.org/abs/2611.37675)|null|
+|**2026-11-27**|**SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy**|Kangcheng Luo et.al.|[2611.37670](http://arxiv.org/abs/2611.37670)|null|
+|**2026-11-27**|**Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents**|Jing Jin et.al.|[2611.37659](http://arxiv.org/abs/2611.37659)|null|
+|**2026-11-27**|**Thinking Like a Mathematician: Counterexample-Guided Bidirectional Reasoning for Mathematical Discovery**|Weitao Huang et.al.|[2611.37608](http://arxiv.org/abs/2611.37608)|null|
+|**2026-11-27**|**A family of integrals for $π$ with the symmetry $z\mapsto 2/z$, and the bound $μ(π)\le 6.0446$**|Michael Moor et.al.|[2611.37544](http://arxiv.org/abs/2611.37544)|null|
+|**2026-11-27**|**Coding Agents Are Zero-Shot Coordinators**|Shashank Reddy Chirra et.al.|[2611.37528](http://arxiv.org/abs/2611.37528)|null|
+|**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|Gang Yang et.al.|[2611.37509](http://arxiv.org/abs/2611.37509)|null|
+|**2026-11-27**|**Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications**|Jan Kolberg et.al.|[2611.37505](http://arxiv.org/abs/2611.37505)|null|
+|**2026-11-27**|**From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents**|Zhuotao Lian et.al.|[2611.37500](http://arxiv.org/abs/2611.37500)|null|
+|**2026-11-27**|**JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search**|Hu Tu et.al.|[2611.37474](http://arxiv.org/abs/2611.37474)|null|
+|**2026-11-27**|**Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes**|Afridi Mahmud et.al.|[2611.37465](http://arxiv.org/abs/2611.37465)|null|
 |**2026-11-25**|**Attack Policy Selection can Mislead Monitor Evaluators**|Charlie Griffin et.al.|[2611.34934](http://arxiv.org/abs/2611.34934)|null|
 |**2026-11-25**|**Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation**|Shaoteng Liu et.al.|[2611.34907](http://arxiv.org/abs/2611.34907)|null|
 |**2026-11-25**|**How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches**|Aakash Goel et.al.|[2611.34875](http://arxiv.org/abs/2611.34875)|null|
@@ -6019,6 +6039,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948](http://arxiv.org/abs/2611.37948)|null|
+|**2026-11-27**|**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**|Stephen Chung et.al.|[2611.37942](http://arxiv.org/abs/2611.37942)|null|
+|**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Xiaoshen Han et.al.|[2611.37941](http://arxiv.org/abs/2611.37941)|null|
+|**2026-11-27**|**Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks**|Samuel Simko et.al.|[2611.37917](http://arxiv.org/abs/2611.37917)|null|
+|**2026-11-27**|**A Proactive Longitudinal Clinical Agent for ICU Monitoring**|Qian Yang et.al.|[2611.37906](http://arxiv.org/abs/2611.37906)|null|
+|**2026-11-27**|**Neurosymbolic disaster assessment from satellite imagery**|Arushi Gupta et.al.|[2611.37905](http://arxiv.org/abs/2611.37905)|null|
+|**2026-11-27**|**The Role of Recurrent Memory in Event-Based Vision**|Xiao Xiang et.al.|[2611.37880](http://arxiv.org/abs/2611.37880)|null|
+|**2026-11-27**|**EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents**|Xinyue Liang et.al.|[2611.37877](http://arxiv.org/abs/2611.37877)|null|
+|**2026-11-27**|**Monitoring Activations for Real-Time Detection of Cyber Misuse**|Carlo Alfano et.al.|[2611.37857](http://arxiv.org/abs/2611.37857)|null|
+|**2026-11-27**|**Generalization, Explainability and Limitation of Weight-Space Programming**|Ali Sharifi-Zarchi et.al.|[2611.37841](http://arxiv.org/abs/2611.37841)|null|
+|**2026-11-27**|**A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation**|Jungseob Lee et.al.|[2611.37839](http://arxiv.org/abs/2611.37839)|null|
+|**2026-11-27**|**GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression**|Nikolai Kaliazin et.al.|[2611.37838](http://arxiv.org/abs/2611.37838)|null|
+|**2026-11-27**|**Explanation-Guided Distillation for Human-Aligned LLM-Judges**|Pouya M. Ghari et.al.|[2611.37828](http://arxiv.org/abs/2611.37828)|null|
+|**2026-11-27**|**Rectifying Latent Dynamics inside Looped Transformers**|Jizhihui Liu et.al.|[2611.37814](http://arxiv.org/abs/2611.37814)|null|
+|**2026-11-27**|**Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors**|Zhiyuan Zhang et.al.|[2611.37798](http://arxiv.org/abs/2611.37798)|null|
+|**2026-11-27**|**Labels, Sources and Routes: Presentation Sensitivity and Advice Following in Language Models**|Rushitha Satla et.al.|[2611.37772](http://arxiv.org/abs/2611.37772)|null|
+|**2026-11-27**|**RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures**|Minjae Choi et.al.|[2611.37751](http://arxiv.org/abs/2611.37751)|null|
+|**2026-11-27**|**HistXLS: Cross-Lingual Text Summarization of Historical Documents**|Matthias Schöffel et.al.|[2611.37746](http://arxiv.org/abs/2611.37746)|null|
+|**2026-11-27**|**Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution**|Haojia Zhang et.al.|[2611.37738](http://arxiv.org/abs/2611.37738)|null|
+|**2026-11-27**|**Granite Docling V2: Technical Report**|Ahmed Nassar et.al.|[2611.37727](http://arxiv.org/abs/2611.37727)|null|
 |**2026-11-25**|**Tracking Any Point with Agentic Visual Reasoning**|Xuweiyi Chen et.al.|[2611.34943](http://arxiv.org/abs/2611.34943)|null|
 |**2026-11-25**|**Can image generation help visual reasoning? An empirical study**|Xueyang Yu et.al.|[2611.34935](http://arxiv.org/abs/2611.34935)|null|
 |**2026-11-25**|**Diverse Alternative Reasoning Traces for Hard Math Problems**|Lukas Aichberger et.al.|[2611.34928](http://arxiv.org/abs/2611.34928)|null|
@@ -11938,6 +11978,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding**|Hai-Long Sun et.al.|[2611.37943](http://arxiv.org/abs/2611.37943)|null|
+|**2026-11-27**|**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**|Stephen Chung et.al.|[2611.37942](http://arxiv.org/abs/2611.37942)|null|
+|**2026-11-27**|**Heartbeat binary catalog identified via convolutional neural networks**|Georgia Kalapotharakou et.al.|[2611.37910](http://arxiv.org/abs/2611.37910)|null|
+|**2026-11-27**|**Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving**|Daniel Dauner et.al.|[2611.37909](http://arxiv.org/abs/2611.37909)|null|
+|**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888](http://arxiv.org/abs/2611.37888)|null|
+|**2026-11-27**|**Exploring the Potential of Multi-objective Optimization for Single-task Model Learning**|Rasa Khosrowshahli et.al.|[2611.37884](http://arxiv.org/abs/2611.37884)|null|
+|**2026-11-27**|**Argus: From Rasterized-Camera Self-Play to Real-Camera Driving**|Yuan Yin et.al.|[2611.37876](http://arxiv.org/abs/2611.37876)|null|
+|**2026-11-27**|**Parvulus: A 10M-Scale World Action Model for Robot Manipulation**|Abdullah Ali Sivas et.al.|[2611.37870](http://arxiv.org/abs/2611.37870)|null|
+|**2026-11-27**|**Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch**|Honglin Zhu et.al.|[2611.37869](http://arxiv.org/abs/2611.37869)|null|
+|**2026-11-27**|**ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision**|Zhuotong Zhou et.al.|[2611.37849](http://arxiv.org/abs/2611.37849)|null|
+|**2026-11-27**|**DPMPC: Learning Diffusion Priors for Model Predictive Control**|Minghui Ye et.al.|[2611.37845](http://arxiv.org/abs/2611.37845)|null|
+|**2026-11-27**|**AMBI: Anytime Model-Based $π$ -Improvement**|Richard Gao et.al.|[2611.37844](http://arxiv.org/abs/2611.37844)|null|
+|**2026-11-27**|**Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning**|Diego Williams et.al.|[2611.37831](http://arxiv.org/abs/2611.37831)|null|
+|**2026-11-27**|**Explanation-Guided Distillation for Human-Aligned LLM-Judges**|Pouya M. Ghari et.al.|[2611.37828](http://arxiv.org/abs/2611.37828)|null|
+|**2026-11-27**|**Two-stage decision making with set relations**|Andreas H Hamel et.al.|[2611.37795](http://arxiv.org/abs/2611.37795)|null|
+|**2026-11-27**|**What an RL agent relearns, retains and overlooks when its world is patched**|Ding Wang et.al.|[2611.37737](http://arxiv.org/abs/2611.37737)|null|
+|**2026-11-27**|**Reinforcement Learning for VLAs Requires Updating Only a Single Layer**|Yueru Jia et.al.|[2611.37735](http://arxiv.org/abs/2611.37735)|null|
+|**2026-11-27**|**Learning Maximal Lyapunov Functions for Deep Reinforcement Learning-based Controllers on Matrix Lie Groups**|Hamza Tariq et.al.|[2611.37732](http://arxiv.org/abs/2611.37732)|null|
+|**2026-11-27**|**PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners**|Wojciech Zdeb et.al.|[2611.37729](http://arxiv.org/abs/2611.37729)|null|
+|**2026-11-27**|**Granite Docling V2: Technical Report**|Ahmed Nassar et.al.|[2611.37727](http://arxiv.org/abs/2611.37727)|null|
 |**2026-11-25**|**DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses**|Meenal Parakh et.al.|[2611.34936](http://arxiv.org/abs/2611.34936)|null|
 |**2026-11-25**|**Attack Policy Selection can Mislead Monitor Evaluators**|Charlie Griffin et.al.|[2611.34934](http://arxiv.org/abs/2611.34934)|null|
 |**2026-11-25**|**Diverse Alternative Reasoning Traces for Hard Math Problems**|Lukas Aichberger et.al.|[2611.34928](http://arxiv.org/abs/2611.34928)|null|
