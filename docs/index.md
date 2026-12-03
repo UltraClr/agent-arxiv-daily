@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Agent Research Papers
-### Automatically Updated on 2026.12.02
+### Automatically Updated on 2026.12.03
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -16,6 +16,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**SpatialDarwin: Harness Evolution for Spatial Reasoning**|Shwetha Ram et.al.|[2612.04338](http://arxiv.org/abs/2612.04338)|null|
+|**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Yang Yi et.al.|[2612.04330](http://arxiv.org/abs/2612.04330)|null|
+|**2026-12-02**|**Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface**|Md Touhidul Islam et.al.|[2612.04309](http://arxiv.org/abs/2612.04309)|null|
+|**2026-12-02**|**Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU**|Arseniy Shishaev et.al.|[2612.04258](http://arxiv.org/abs/2612.04258)|null|
+|**2026-12-02**|**Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System**|Ding Lin Lee et.al.|[2612.04234](http://arxiv.org/abs/2612.04234)|null|
+|**2026-12-02**|**DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory**|Min-Seop Kwak et.al.|[2612.04169](http://arxiv.org/abs/2612.04169)|null|
+|**2026-12-02**|**DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale**|Sam Mady et.al.|[2612.04162](http://arxiv.org/abs/2612.04162)|null|
+|**2026-12-02**|**Heterogeneous Fréchet Approximations and Wild Bootstrap for Sums of High-Dimensional Physical Dependent Heavy Tailed Random Variables**|Jonathan B. Hill et.al.|[2612.03987](http://arxiv.org/abs/2612.03987)|null|
+|**2026-12-02**|**Agentic program search for primordial black hole models in single-field inflation**|Ze-Yu Peng et.al.|[2612.03968](http://arxiv.org/abs/2612.03968)|null|
+|**2026-12-02**|**EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation**|Riasad Alvi et.al.|[2612.03867](http://arxiv.org/abs/2612.03867)|null|
+|**2026-12-02**|**Evidence and Trends in AI Monitorability**|Jordan Taylor et.al.|[2612.03862](http://arxiv.org/abs/2612.03862)|null|
+|**2026-12-02**|**Inverse VFX: Recovering Executable Effect Trees from Text and Video**|Dongge Yu et.al.|[2612.03822](http://arxiv.org/abs/2612.03822)|null|
+|**2026-12-02**|**Agent Workflows: Architecture, Frameworks, and Optimization**|Yuyang Cheng et.al.|[2612.03811](http://arxiv.org/abs/2612.03811)|null|
+|**2026-12-02**|**PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation**|Riccardo D'Ercole et.al.|[2612.03735](http://arxiv.org/abs/2612.03735)|null|
+|**2026-12-02**|**Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes**|Xuqian Ren et.al.|[2612.03734](http://arxiv.org/abs/2612.03734)|null|
+|**2026-12-02**|**Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers**|Dmytro Nochevnov et.al.|[2612.03603](http://arxiv.org/abs/2612.03603)|null|
+|**2026-12-02**|**Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls**|Ridwan Amure et.al.|[2612.03586](http://arxiv.org/abs/2612.03586)|null|
+|**2026-12-02**|**Can AI Coding Agents Automate the Generation of Intrusion Detection Datasets for SDNs?**|Majd Latah et.al.|[2612.03566](http://arxiv.org/abs/2612.03566)|null|
+|**2026-12-02**|**Code-as-Agent: A Meta-Agent Automatically Evolving T2I Agents as Executable Programs**|Zhengqiang Zhang et.al.|[2612.03558](http://arxiv.org/abs/2612.03558)|null|
+|**2026-12-02**|**Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries**|Jeremy Canale et.al.|[2612.03557](http://arxiv.org/abs/2612.03557)|null|
 |**2026-11-27**|**MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses**|Sohee Yang et.al.|[2611.37957](http://arxiv.org/abs/2611.37957)|null|
 |**2026-11-27**|**Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments**|Anqi Li et.al.|[2611.37955](http://arxiv.org/abs/2611.37955)|null|
 |**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Xiaoshen Han et.al.|[2611.37941](http://arxiv.org/abs/2611.37941)|null|
@@ -6039,6 +6059,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
+|**2026-12-02**|**Praxis-1: From Video Pretraining to Robot Control**|Aarush Gupta et.al.|[2612.04352](http://arxiv.org/abs/2612.04352)|null|
+|**2026-12-02**|**Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding**|Woojeong Jin et.al.|[2612.04349](http://arxiv.org/abs/2612.04349)|null|
+|**2026-12-02**|**SpatialDarwin: Harness Evolution for Spatial Reasoning**|Shwetha Ram et.al.|[2612.04338](http://arxiv.org/abs/2612.04338)|null|
+|**2026-12-02**|**Unwrite: Deleting Records from Linear Attention Memory without Replay**|Yihao Qiao et.al.|[2612.04321](http://arxiv.org/abs/2612.04321)|null|
+|**2026-12-02**|**Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface**|Md Touhidul Islam et.al.|[2612.04309](http://arxiv.org/abs/2612.04309)|null|
+|**2026-12-02**|**Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction**|Saar Shoer et.al.|[2612.04304](http://arxiv.org/abs/2612.04304)|null|
+|**2026-12-02**|**Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization**|Yangchengyu Zhou et.al.|[2612.04275](http://arxiv.org/abs/2612.04275)|null|
+|**2026-12-02**|**Crashtral: A Foundation Model for Full-Vehicle Crash Simulation**|Benjamin Holzschuh et.al.|[2612.04257](http://arxiv.org/abs/2612.04257)|null|
+|**2026-12-02**|**Additive write-time verification corrects early-committed visual errors**|Chenxi He et.al.|[2612.04227](http://arxiv.org/abs/2612.04227)|null|
+|**2026-12-02**|**StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL**|Qihong Lin et.al.|[2612.04220](http://arxiv.org/abs/2612.04220)|null|
+|**2026-12-02**|**CORO-V: Consistent Orientations of Multiple Objects in Video**|Taha Koleilat et.al.|[2612.04204](http://arxiv.org/abs/2612.04204)|null|
+|**2026-12-02**|**JeVLM: System 1.5 Made Easy for VLMs**|Shihua Zhang et.al.|[2612.04177](http://arxiv.org/abs/2612.04177)|null|
+|**2026-12-02**|**Fast and Adaptive Visual Memory for Video and World Models**|Liyuan Zhu et.al.|[2612.04174](http://arxiv.org/abs/2612.04174)|null|
+|**2026-12-02**|**DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale**|Sam Mady et.al.|[2612.04162](http://arxiv.org/abs/2612.04162)|null|
+|**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|Zuoxu Wang et.al.|[2612.04141](http://arxiv.org/abs/2612.04141)|null|
+|**2026-12-02**|**Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation**|Mengzhuo Chen et.al.|[2612.04126](http://arxiv.org/abs/2612.04126)|null|
+|**2026-12-02**|**Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems**|Sergey Zeltyn et.al.|[2612.04118](http://arxiv.org/abs/2612.04118)|null|
+|**2026-12-02**|**JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback**|Qingchen Xie et.al.|[2612.04116](http://arxiv.org/abs/2612.04116)|null|
+|**2026-12-02**|**Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning**|Fuyuan Zhang et.al.|[2612.04106](http://arxiv.org/abs/2612.04106)|null|
 |**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Yaobo Liang et.al.|[2611.37948](http://arxiv.org/abs/2611.37948)|null|
 |**2026-11-27**|**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**|Stephen Chung et.al.|[2611.37942](http://arxiv.org/abs/2611.37942)|null|
 |**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Xiaoshen Han et.al.|[2611.37941](http://arxiv.org/abs/2611.37941)|null|
@@ -11978,6 +12018,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|Qixin Xiao et.al.|[2612.04361](http://arxiv.org/abs/2612.04361)|null|
+|**2026-12-02**|**Grounded Policy Learning for Computer Use Agents**|Hyunseo Yang et.al.|[2612.04357](http://arxiv.org/abs/2612.04357)|null|
+|**2026-12-02**|**Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks**|Shubham Sanjeev Kolhe et.al.|[2612.04327](http://arxiv.org/abs/2612.04327)|null|
+|**2026-12-02**|**A proof-of-concept simulation study of detector-scattered coincidences for attenuation map estimation in plastic scintillator PET**|Satyam Tiwari et.al.|[2612.04326](http://arxiv.org/abs/2612.04326)|null|
+|**2026-12-02**|**Generative Curriculum Learning**|Animesh Jha et.al.|[2612.04319](http://arxiv.org/abs/2612.04319)|null|
+|**2026-12-02**|**Sparse grids corrected by digital nets: optimal explicit sampling recovery of functions with bounded mixed derivative in $L_p$**|Bernd Käßemodel et.al.|[2612.04302](http://arxiv.org/abs/2612.04302)|null|
+|**2026-12-02**|**IPTCD: A CMOS Image Sensor Architecture for In-Pixel Temporal Change Detection**|Md Rahatul Islam Udoy et.al.|[2612.04238](http://arxiv.org/abs/2612.04238)|null|
+|**2026-12-02**|**StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL**|Qihong Lin et.al.|[2612.04220](http://arxiv.org/abs/2612.04220)|null|
+|**2026-12-02**|**Beyond Rational Partners: Aligning with Human Risk-Sensitivity in Human-Autonomy Teams**|Mason O. Smith et.al.|[2612.04188](http://arxiv.org/abs/2612.04188)|null|
+|**2026-12-02**|**DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale**|Sam Mady et.al.|[2612.04162](http://arxiv.org/abs/2612.04162)|null|
+|**2026-12-02**|**State-space modeling and Bayesian inference for pulsar timing data with CARMA processes**|Hippolyte Quelquejay Leclere et.al.|[2612.04153](http://arxiv.org/abs/2612.04153)|null|
+|**2026-12-02**|**Reinforcement Learning of Active Weights for Portfolio Optimization**|Joshua Rosaler et.al.|[2612.04137](http://arxiv.org/abs/2612.04137)|null|
+|**2026-12-02**|**Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning**|Fuyuan Zhang et.al.|[2612.04106](http://arxiv.org/abs/2612.04106)|null|
+|**2026-12-02**|**Optimal Quantization for the Cost-Optimal Control of a Photovoltaic-Based Microgrid under Uncertainty**|Paul Honore Takam et.al.|[2612.04063](http://arxiv.org/abs/2612.04063)|null|
+|**2026-12-02**|**Low-Variance Importance Sampling for Discretely Observed Stochastic Differential Equations**|Karl Hammar et.al.|[2612.04057](http://arxiv.org/abs/2612.04057)|null|
+|**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Fei Ni et.al.|[2612.04051](http://arxiv.org/abs/2612.04051)|null|
+|**2026-12-02**|**Multilevel importance sampling with Brownian-bridge preintegration for SDE rare-event probabilities**|Nadhir Ben Rached et.al.|[2612.04046](http://arxiv.org/abs/2612.04046)|null|
+|**2026-12-02**|**Pessimistic Process Supervision for Medical Reasoning**|Mohamed Imed Eddine Ghebriout et.al.|[2612.04036](http://arxiv.org/abs/2612.04036)|null|
+|**2026-12-02**|**Timing-based suppression of solid-target background in gaseous kaonic atom spectroscopy with SIDDHARTA-2 Veto-1**|M A Iliescu et.al.|[2612.04035](http://arxiv.org/abs/2612.04035)|null|
+|**2026-12-02**|**Coherent Control in Phase Space: Steering Dynamics with Protocols Designed via Optimal Transport**|Jithin D. George et.al.|[2612.04004](http://arxiv.org/abs/2612.04004)|null|
 |**2026-11-27**|**Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding**|Hai-Long Sun et.al.|[2611.37943](http://arxiv.org/abs/2611.37943)|null|
 |**2026-11-27**|**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**|Stephen Chung et.al.|[2611.37942](http://arxiv.org/abs/2611.37942)|null|
 |**2026-11-27**|**Heartbeat binary catalog identified via convolutional neural networks**|Georgia Kalapotharakou et.al.|[2611.37910](http://arxiv.org/abs/2611.37910)|null|
