@@ -1,5 +1,5 @@
 # Agent Research Papers
-> Updated on 2026.12.14
+> Updated on 2026.12.15
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -6174,7 +6174,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-03-28, **"Elementary, My Dear Watson." Detecting Malicious Skills via Neuro-Symbolic Reasoning across Heterogeneous Artifacts**, Shenao Wang et.al., Paper: [http://arxiv.org/abs/2603.27204](http://arxiv.org/abs/2603.27204)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -12253,7 +12253,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-02-20, **"How Do I ...?": Procedural Questions Predominate Student-LLM Chatbot Conversations**, Alexandra Neagu et.al., Paper: [http://arxiv.org/abs/2602.18372](http://arxiv.org/abs/2602.18372)
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -15011,7 +15011,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-07-29, **Minimal Markovization via Stable Quotients in Holonomy-Cover Decision Processes**, Zuyuan Zhang et.al., Paper: [http://arxiv.org/abs/2607.27132](http://arxiv.org/abs/2607.27132)
 - 2025-12-24, **Minijets and Broken Stationarity in a Blazar : Novel Insights into the Origin of $γ$ -ray Variability in CTA 102**, Agniva Roychowdhury et.al., Paper: [http://arxiv.org/abs/2512.21240](http://arxiv.org/abs/2512.21240)
 - 2025-10-28, **MiniOneRec: An Open-Source Framework for Scaling Generative Recommendation**, Xiaoyu Kong et.al., Paper: [http://arxiv.org/abs/2510.24431](http://arxiv.org/abs/2510.24431)
-- 2026-12-07, **MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**,  MiniMax et.al., Paper: [http://arxiv.org/abs/2612.11484](http://arxiv.org/abs/2612.11484)
+- 2026-12-07, **MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**, MiniMax et.al., Paper: [http://arxiv.org/abs/2612.11484](http://arxiv.org/abs/2612.11484)
 - 2026-09-10, **MindTopo: Can Foundation Models Reason in Topological Space?**, Yunfei Ge et.al., Paper: [http://arxiv.org/abs/2609.11900](http://arxiv.org/abs/2609.11900)
 - 2025-12-02, **MindGPT-4ov: An Enhanced MLLM via a Multi-Stage Post-Training Paradigm**, Wei Chen et.al., Paper: [http://arxiv.org/abs/2512.02895](http://arxiv.org/abs/2512.02895)
 - 2025-12-15, **MindDrive: A Vision-Language-Action Model for Autonomous Driving via Online Reinforcement Learning**, Haoyu Fu et.al., Paper: [http://arxiv.org/abs/2512.13636](http://arxiv.org/abs/2512.13636)
@@ -18257,7 +18257,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 - 2026-10-09, **$L_0$ Feature Selection via Monte Carlo Tree Search in High-Dimensional Financial Regression**, Cameron Mouangue et.al., Paper: [http://arxiv.org/abs/2610.13574](http://arxiv.org/abs/2610.13574)
 - 2026-04-17, **$G_2$ -structures as Octonion Algebras**, Isak Sundelius et.al., Paper: [http://arxiv.org/abs/2604.15966](http://arxiv.org/abs/2604.15966)
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 Notes: 
 
