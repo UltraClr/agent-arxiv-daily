@@ -1,5 +1,5 @@
 # Agent Research Papers
-### Automatically Updated on 2026.12.16
+### Automatically Updated on 2026.12.17
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents**|Aymen Fakhreddine et.al.|[2612.26947](http://arxiv.org/abs/2612.26947)|null|
+|**2026-12-16**|**Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops**|Zhonghao Liu et.al.|[2612.26944](http://arxiv.org/abs/2612.26944)|null|
+|**2026-12-16**|**Nobody Reads the Code Anymore. Time for Software Engineering!**|Giuseppe Destefanis et.al.|[2612.26924](http://arxiv.org/abs/2612.26924)|null|
+|**2026-12-16**|**ACES: Specializing Query Engines with AI Agents under Assumption Contracts**|Chenyang Zhang et.al.|[2612.26905](http://arxiv.org/abs/2612.26905)|null|
+|**2026-12-16**|**zapOS: A Framework for OS Evolution**|Aneesh Durg et.al.|[2612.26896](http://arxiv.org/abs/2612.26896)|null|
+|**2026-12-16**|**ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning**|Justin Chih-Yao Chen et.al.|[2612.26870](http://arxiv.org/abs/2612.26870)|null|
+|**2026-12-16**|**WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search**|Michael Dinzinger et.al.|[2612.26861](http://arxiv.org/abs/2612.26861)|null|
+|**2026-12-16**|**Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents**|Titus Buckworth et.al.|[2612.26858](http://arxiv.org/abs/2612.26858)|null|
+|**2026-12-16**|**When Skill Libraries Help Coding Agents: Lessons for Practice**|Kishanthan Thangarajah et.al.|[2612.26833](http://arxiv.org/abs/2612.26833)|null|
+|**2026-12-16**|**Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli**|Yinshuai Li et.al.|[2612.26821](http://arxiv.org/abs/2612.26821)|null|
+|**2026-12-16**|**Ask2Solve: Teaching Coding Agents to Ask in Multi-Turn Conversations**|Kishanthan Thangarajah et.al.|[2612.26814](http://arxiv.org/abs/2612.26814)|null|
+|**2026-12-16**|**Towards a medical world model: architecture, roadmap and endgame**|Xiaofan Zhang et.al.|[2612.26808](http://arxiv.org/abs/2612.26808)|null|
+|**2026-12-16**|**Silent Failures in Tool-Using LLM Agents**|Adnan Malkani et.al.|[2612.26750](http://arxiv.org/abs/2612.26750)|null|
+|**2026-12-16**|**AuraWorld: An Agent Harness for Self-Evolving Code to World**|Yaqi Zhao et.al.|[2612.26709](http://arxiv.org/abs/2612.26709)|null|
+|**2026-12-16**|**Building Better WebAssembly Decompilers with Large Language Models**|Emmanuele Massidda et.al.|[2612.26703](http://arxiv.org/abs/2612.26703)|null|
+|**2026-12-16**|**From Selection to Synthesis: LLM-Guided Tuning of MPI Collectives**|Sascha Hunold et.al.|[2612.26679](http://arxiv.org/abs/2612.26679)|null|
+|**2026-12-16**|**SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?**|Yuyang Wu et.al.|[2612.26678](http://arxiv.org/abs/2612.26678)|null|
+|**2026-12-16**|**AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents**|Saleha Muzammil et.al.|[2612.26660](http://arxiv.org/abs/2612.26660)|null|
+|**2026-12-16**|**Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments**|Jianfei Guo et.al.|[2612.26639](http://arxiv.org/abs/2612.26639)|null|
+|**2026-12-16**|**BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings**|Zhouyuan Xu et.al.|[2612.26617](http://arxiv.org/abs/2612.26617)|null|
 |**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
 |**2026-12-15**|**OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy**|Tianye Ding et.al.|[2612.25136](http://arxiv.org/abs/2612.25136)|null|
 |**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Weiye Hu et.al.|[2612.25122](http://arxiv.org/abs/2612.25122)|null|
@@ -6216,7 +6236,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2024-01-30**|**A mechanism for discovering semantic relationships among agent communication protocols**|Idoia Berges et.al.|[2401.16216](http://arxiv.org/abs/2401.16216)|null|
 |**2024-01-23**|**Semantic Web Technology for Agent Communication Protocols**|Idoia Berges et.al.|[2401.11841](http://arxiv.org/abs/2401.11841)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -12337,7 +12357,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2023-09-06**|**Making Large Language Models Better Reasoners with Alignment**|Peiyi Wang et.al.|[2309.02144](http://arxiv.org/abs/2309.02144)|null|
 |**2023-06-27**|**Low-Rank Prune-And-Factorize for Language Model Compression**|Siyu Ren et.al.|[2306.14152](http://arxiv.org/abs/2306.14152)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -18383,7 +18403,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2019-11-14**|**Accelerating Training in Pommerman with Imitation and Reinforcement Learning**|Hardik Meisheri et.al.|[1911.04947](http://arxiv.org/abs/1911.04947)|null|
 |**2018-11-20**|**Modelling the Dynamic Joint Policy of Teammates with Attention Multi-agent DDPG**|Hangyu Mao et.al.|[1811.07029](http://arxiv.org/abs/1811.07029)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 Notes: 
 
