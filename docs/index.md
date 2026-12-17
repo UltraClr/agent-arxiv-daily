@@ -16,6 +16,16 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design**|Ruirong Huang et.al.|[2612.27211](http://arxiv.org/abs/2612.27211)|null|
+|**2026-12-16**|**Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness**|Jiacheng Cui et.al.|[2612.27210](http://arxiv.org/abs/2612.27210)|null|
+|**2026-12-16**|**LidarCity: LiDAR Simulation in a Procedurally Generated World**|Anastasiia Lelekova et.al.|[2612.27206](http://arxiv.org/abs/2612.27206)|null|
+|**2026-12-16**|**Object-side Representation Engineering: Social Representations and their Function in Large Language Models**|Jiaxing Wu et.al.|[2612.27167](http://arxiv.org/abs/2612.27167)|null|
+|**2026-12-16**|**Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning**|Xinkun Wang et.al.|[2612.27115](http://arxiv.org/abs/2612.27115)|null|
+|**2026-12-16**|**CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents**|Giovanni Dettori et.al.|[2612.27096](http://arxiv.org/abs/2612.27096)|null|
+|**2026-12-16**|**BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI**|Qizhen Lan et.al.|[2612.27086](http://arxiv.org/abs/2612.27086)|null|
+|**2026-12-16**|**MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning**|Peter Sushko et.al.|[2612.27067](http://arxiv.org/abs/2612.27067)|null|
+|**2026-12-16**|**Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems**|Milan Ganai et.al.|[2612.27056](http://arxiv.org/abs/2612.27056)|null|
+|**2026-12-16**|**StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents**|Liang You et.al.|[2612.26972](http://arxiv.org/abs/2612.26972)|null|
 |**2026-12-16**|**Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents**|Aymen Fakhreddine et.al.|[2612.26947](http://arxiv.org/abs/2612.26947)|null|
 |**2026-12-16**|**Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops**|Zhonghao Liu et.al.|[2612.26944](http://arxiv.org/abs/2612.26944)|null|
 |**2026-12-16**|**Nobody Reads the Code Anymore. Time for Software Engineering!**|Giuseppe Destefanis et.al.|[2612.26924](http://arxiv.org/abs/2612.26924)|null|
@@ -6235,6 +6245,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**Sampling a Language Model by Perturbing Its Weights**|Akshat Gupta et.al.|[2612.27227](http://arxiv.org/abs/2612.27227)|null|
+|**2026-12-16**|**Conformal Prediction Under Calibration Data Leakage in Language Models**|Renjitha Kulavil et.al.|[2612.27189](http://arxiv.org/abs/2612.27189)|null|
+|**2026-12-16**|**Object-side Representation Engineering: Social Representations and their Function in Large Language Models**|Jiaxing Wu et.al.|[2612.27167](http://arxiv.org/abs/2612.27167)|null|
+|**2026-12-16**|**Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking**|Alexander Agroskin et.al.|[2612.27166](http://arxiv.org/abs/2612.27166)|null|
+|**2026-12-16**|**PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking**|Yupeng Qiu et.al.|[2612.27116](http://arxiv.org/abs/2612.27116)|null|
+|**2026-12-16**|**NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex**|Gabriel D{í}az Ramos et.al.|[2612.27110](http://arxiv.org/abs/2612.27110)|null|
+|**2026-12-16**|**Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech**|Qize Yu et.al.|[2612.27098](http://arxiv.org/abs/2612.27098)|null|
+|**2026-12-16**|**BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI**|Qizhen Lan et.al.|[2612.27086](http://arxiv.org/abs/2612.27086)|null|
+|**2026-12-16**|**Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering**|Dai Ba Nguyen et.al.|[2612.27085](http://arxiv.org/abs/2612.27085)|null|
+|**2026-12-16**|**SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages**|Avyav Kumar Singh et.al.|[2612.27083](http://arxiv.org/abs/2612.27083)|null|
+|**2026-12-16**|**Act to See: Evolving Articulated Memory for Vision-Language Manipulation**|Yifeng Liu et.al.|[2612.27082](http://arxiv.org/abs/2612.27082)|null|
+|**2026-12-16**|**Are we aligned yet?**|Shiyun Dong et.al.|[2612.27075](http://arxiv.org/abs/2612.27075)|null|
+|**2026-12-16**|**ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs**|Abhishek Tyagi et.al.|[2612.27039](http://arxiv.org/abs/2612.27039)|null|
+|**2026-12-16**|**Fast Weight External Memory**|Samuel Yuan et.al.|[2612.27029](http://arxiv.org/abs/2612.27029)|null|
+|**2026-12-16**|**Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage**|Manurag Khullar et.al.|[2612.27016](http://arxiv.org/abs/2612.27016)|null|
+|**2026-12-16**|**Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work**|Juliette Woodrow et.al.|[2612.27012](http://arxiv.org/abs/2612.27012)|null|
+|**2026-12-16**|**Semantics over structure - on the importance of Grounding Concept Embeddings**|Davide Cavicchini et.al.|[2612.26993](http://arxiv.org/abs/2612.26993)|null|
+|**2026-12-16**|**VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding**|Yuhao Qin et.al.|[2612.26985](http://arxiv.org/abs/2612.26985)|null|
+|**2026-12-16**|**Generative Artificial Intelligence**|Raphaël Millière et.al.|[2612.26960](http://arxiv.org/abs/2612.26960)|null|
+|**2026-12-16**|**Alambic: Open Medical Rerankers**|Guillaume Béguec et.al.|[2612.26959](http://arxiv.org/abs/2612.26959)|null|
 |**2026-12-15**|**ReSight: Agentic Tracking for Referring Video Object Segmentation**|Ardalan Aryashad et.al.|[2612.25148](http://arxiv.org/abs/2612.25148)|null|
 |**2026-12-15**|**OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy**|Tianye Ding et.al.|[2612.25136](http://arxiv.org/abs/2612.25136)|null|
 |**2026-12-15**|**Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry**|Haochen Luo Qi Liu et.al.|[2612.25128](http://arxiv.org/abs/2612.25128)|null|
@@ -12354,6 +12384,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-16**|**From seeds to supermassive black holes: observational diagnostics of black hole seeding at high redshift**|Maulik Bhatt et.al.|[2612.27207](http://arxiv.org/abs/2612.27207)|null|
+|**2026-12-16**|**Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning**|Xinkun Wang et.al.|[2612.27115](http://arxiv.org/abs/2612.27115)|null|
+|**2026-12-16**|**Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**|Shihao Xu et.al.|[2612.27068](http://arxiv.org/abs/2612.27068)|null|
+|**2026-12-16**|**MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning**|Peter Sushko et.al.|[2612.27067](http://arxiv.org/abs/2612.27067)|null|
+|**2026-12-16**|**Force Sensorless Learning-Based Adaptive Admittance Control for Cooperative Dual-Arm Manipulations**|Nuo Chen et.al.|[2612.27036](http://arxiv.org/abs/2612.27036)|null|
+|**2026-12-16**|**Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning**|Zhenglin Wan et.al.|[2612.26994](http://arxiv.org/abs/2612.26994)|null|
+|**2026-12-16**|**MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand**|Xiyue Dong et.al.|[2612.26945](http://arxiv.org/abs/2612.26945)|null|
+|**2026-12-16**|**Improving Video Generation with Learned Dense Rewards**|Hongchi Xia et.al.|[2612.26930](http://arxiv.org/abs/2612.26930)|null|
+|**2026-12-16**|**TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning**|Zeyi Liu et.al.|[2612.26920](http://arxiv.org/abs/2612.26920)|null|
+|**2026-12-16**|**Sample size calculation for Bayesian clinical trials borrowing historical controls**|Saverio Fontana et.al.|[2612.26917](http://arxiv.org/abs/2612.26917)|null|
+|**2026-12-16**|**Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight**|Arsyi Aziz et.al.|[2612.26895](http://arxiv.org/abs/2612.26895)|null|
+|**2026-12-16**|**From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation**|Xinhao Cai et.al.|[2612.26893](http://arxiv.org/abs/2612.26893)|null|
+|**2026-12-16**|**Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints**|Pedro Ferreira et.al.|[2612.26885](http://arxiv.org/abs/2612.26885)|null|
+|**2026-12-16**|**Light-assisted collisions between two dysprosium atoms in optical tweezers**|Giulio Biagioni et.al.|[2612.26882](http://arxiv.org/abs/2612.26882)|null|
+|**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**| GigaBrain Team et.al.|[2612.26856](http://arxiv.org/abs/2612.26856)|null|
+|**2026-12-16**|**Wigner crystallization of the three-dimensional electron gas from neural quantum states**|Gabriel Pescia et.al.|[2612.26837](http://arxiv.org/abs/2612.26837)|null|
+|**2026-12-16**|**Context-conditioned reinforcement learning for greenhouse climate control: When does conditioning on physical coefficients help?**|Gürkan Soykan et.al.|[2612.26788](http://arxiv.org/abs/2612.26788)|null|
+|**2026-12-16**|**Measurement of jet observables sensitive to $c$-quark fragmentation using events containing a $W$ boson and a charmed meson in $pp$ collisions at $\sqrt{s} = 13$ TeV with the ATLAS detector**| ATLAS Collaboration et.al.|[2612.26770](http://arxiv.org/abs/2612.26770)|null|
+|**2026-12-16**|**EventReasoner: Event-based Visual Reasoning with Verifiable Rewards**|Yijin Xu et.al.|[2612.26759](http://arxiv.org/abs/2612.26759)|null|
+|**2026-12-16**|**Policy Optimization in Finite-Horizon Markov Decision Processes**|Junkai Hu et.al.|[2612.26733](http://arxiv.org/abs/2612.26733)|null|
 |**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration**|Taoyuan Yu et.al.|[2612.25117](http://arxiv.org/abs/2612.25117)|null|
 |**2026-12-15**|**Reinforcement Learning for Condition-Based Maintenance of Load-Sharing k-out-of-n Systems with Multi-State Degradation**|Maryam Arabzadeh Jamali et.al.|[2612.25089](http://arxiv.org/abs/2612.25089)|null|
 |**2026-12-15**|**Recency Decayed Prioritization for Context Estimation in Contextual MDPs**|Param Budhraja et.al.|[2612.25083](http://arxiv.org/abs/2612.25083)|null|
