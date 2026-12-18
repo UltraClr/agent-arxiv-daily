@@ -1,5 +1,5 @@
 # Agent Research Papers
-### Automatically Updated on 2026.12.17
+### Automatically Updated on 2026.12.18
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents**|Zihang Yu et.al.|[2612.28456](http://arxiv.org/abs/2612.28456)|null|
+|**2026-12-17**|**ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio**|Ziliang Wang et.al.|[2612.28403](http://arxiv.org/abs/2612.28403)|null|
+|**2026-12-17**|**Hidden Malicious Behaviors in Intent-to-Transaction Agents**|Oğuzhan Ersoy et.al.|[2612.28362](http://arxiv.org/abs/2612.28362)|null|
+|**2026-12-17**|**Concise by Design: Right-Sizing Agent Communication Networks**|Carolina Fortuna et.al.|[2612.28309](http://arxiv.org/abs/2612.28309)|null|
+|**2026-12-17**|**GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements**|Xinyi Zhou et.al.|[2612.28293](http://arxiv.org/abs/2612.28293)|null|
+|**2026-12-17**|**Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data**|Hadi Tavassol et.al.|[2612.28288](http://arxiv.org/abs/2612.28288)|null|
+|**2026-12-17**|**Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation**|Jingchen Nie et.al.|[2612.28265](http://arxiv.org/abs/2612.28265)|null|
+|**2026-12-17**|**Religion-like dynamics can emerge in toy models of AI agent collectives**|Joshua Z. Stadlan et.al.|[2612.28195](http://arxiv.org/abs/2612.28195)|null|
+|**2026-12-17**|**LLM-Based Automated Penetration Testing**|Jiaren Peng et.al.|[2612.28153](http://arxiv.org/abs/2612.28153)|null|
+|**2026-12-17**|**Reduce-Forward: A Semantic Switching Architecture for the Internet of Agents**|Wai-xi Liu et.al.|[2612.28148](http://arxiv.org/abs/2612.28148)|null|
+|**2026-12-17**|**Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation**|Yuanfeng Hu et.al.|[2612.28129](http://arxiv.org/abs/2612.28129)|null|
+|**2026-12-17**|**Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task**|Pranav Guruprasad et.al.|[2612.28098](http://arxiv.org/abs/2612.28098)|null|
+|**2026-12-17**|**AXN: an agent interconnection and exchange network architecture**|Zihao Shao et.al.|[2612.28070](http://arxiv.org/abs/2612.28070)|null|
+|**2026-12-17**|**EduAgent: A Visual Feedback Agent for Teaching Python to Novices**|Jinyu Cai et.al.|[2612.28067](http://arxiv.org/abs/2612.28067)|null|
+|**2026-12-17**|**Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents**|Haoxuan Jia et.al.|[2612.28038](http://arxiv.org/abs/2612.28038)|null|
+|**2026-12-17**|**How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use**|Sirisilp Kongsilp et.al.|[2612.28037](http://arxiv.org/abs/2612.28037)|null|
+|**2026-12-17**|**Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents**|Zezhong Ren et.al.|[2612.28020](http://arxiv.org/abs/2612.28020)|null|
+|**2026-12-17**|**ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents**|Hyunwoo Jung et.al.|[2612.28010](http://arxiv.org/abs/2612.28010)|null|
+|**2026-12-17**|**Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions**|Qichang Zheng et.al.|[2612.27996](http://arxiv.org/abs/2612.27996)|null|
+|**2026-12-17**|**ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents**|Haojie Lei et.al.|[2612.27994](http://arxiv.org/abs/2612.27994)|null|
 |**2026-12-16**|**Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design**|Ruirong Huang et.al.|[2612.27211](http://arxiv.org/abs/2612.27211)|null|
 |**2026-12-16**|**Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness**|Jiacheng Cui et.al.|[2612.27210](http://arxiv.org/abs/2612.27210)|null|
 |**2026-12-16**|**LidarCity: LiDAR Simulation in a Procedurally Generated World**|Anastasiia Lelekova et.al.|[2612.27206](http://arxiv.org/abs/2612.27206)|null|
@@ -6246,7 +6266,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2024-01-30**|**A mechanism for discovering semantic relationships among agent communication protocols**|Idoia Berges et.al.|[2401.16216](http://arxiv.org/abs/2401.16216)|null|
 |**2024-01-23**|**Semantic Web Technology for Agent Communication Protocols**|Idoia Berges et.al.|[2401.11841](http://arxiv.org/abs/2401.11841)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -12387,7 +12407,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2023-09-06**|**Making Large Language Models Better Reasoners with Alignment**|Peiyi Wang et.al.|[2309.02144](http://arxiv.org/abs/2309.02144)|null|
 |**2023-06-27**|**Low-Rank Prune-And-Factorize for Language Model Compression**|Siyu Ren et.al.|[2306.14152](http://arxiv.org/abs/2306.14152)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Reinforcement Learning
 
@@ -18453,7 +18473,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2019-11-14**|**Accelerating Training in Pommerman with Imitation and Reinforcement Learning**|Hardik Meisheri et.al.|[1911.04947](http://arxiv.org/abs/1911.04947)|null|
 |**2018-11-20**|**Modelling the Dynamic Joint Policy of Teammates with Attention Multi-agent DDPG**|Hangyu Mao et.al.|[1811.07029](http://arxiv.org/abs/1811.07029)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 Notes: 
 
