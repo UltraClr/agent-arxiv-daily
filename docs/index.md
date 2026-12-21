@@ -12518,10 +12518,10 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-16**|**From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation**|Xinhao Cai et.al.|[2612.26893](http://arxiv.org/abs/2612.26893)|null|
 |**2026-12-16**|**Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints**|Pedro Ferreira et.al.|[2612.26885](http://arxiv.org/abs/2612.26885)|null|
 |**2026-12-16**|**Light-assisted collisions between two dysprosium atoms in optical tweezers**|Giulio Biagioni et.al.|[2612.26882](http://arxiv.org/abs/2612.26882)|null|
-|**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**| GigaBrain Team et.al.|[2612.26856](http://arxiv.org/abs/2612.26856)|null|
+|**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**|GigaBrain Team et.al.|[2612.26856](http://arxiv.org/abs/2612.26856)|null|
 |**2026-12-16**|**Wigner crystallization of the three-dimensional electron gas from neural quantum states**|Gabriel Pescia et.al.|[2612.26837](http://arxiv.org/abs/2612.26837)|null|
 |**2026-12-16**|**Context-conditioned reinforcement learning for greenhouse climate control: When does conditioning on physical coefficients help?**|Gürkan Soykan et.al.|[2612.26788](http://arxiv.org/abs/2612.26788)|null|
-|**2026-12-16**|**Measurement of jet observables sensitive to $c$-quark fragmentation using events containing a $W$ boson and a charmed meson in $pp$ collisions at $\sqrt{s} = 13$ TeV with the ATLAS detector**| ATLAS Collaboration et.al.|[2612.26770](http://arxiv.org/abs/2612.26770)|null|
+|**2026-12-16**|**Measurement of jet observables sensitive to $c$-quark fragmentation using events containing a $W$ boson and a charmed meson in $pp$ collisions at $\sqrt{s} = 13$ TeV with the ATLAS detector**|ATLAS Collaboration et.al.|[2612.26770](http://arxiv.org/abs/2612.26770)|null|
 |**2026-12-16**|**EventReasoner: Event-based Visual Reasoning with Verifiable Rewards**|Yijin Xu et.al.|[2612.26759](http://arxiv.org/abs/2612.26759)|null|
 |**2026-12-16**|**Policy Optimization in Finite-Horizon Markov Decision Processes**|Junkai Hu et.al.|[2612.26733](http://arxiv.org/abs/2612.26733)|null|
 |**2026-12-15**|**World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration**|Taoyuan Yu et.al.|[2612.25117](http://arxiv.org/abs/2612.25117)|null|
