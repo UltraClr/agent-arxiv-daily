@@ -1,5 +1,5 @@
 # Agent Research Papers
-### Automatically Updated on 2026.12.20
+### Automatically Updated on 2026.12.21
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -21,6 +21,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding**|Wenhao Zhang et.al.|[2612.30523](http://arxiv.org/abs/2612.30523)|null|
+|**2026-12-18**|**Managing Per-Thread State in C++ Across Threading APIs and Implementations: An Experimental Study and Guidelines**|Daniel Langr et.al.|[2612.30482](http://arxiv.org/abs/2612.30482)|null|
+|**2026-12-18**|**Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents**|Aniruddha Mukherjee et.al.|[2612.30413](http://arxiv.org/abs/2612.30413)|null|
+|**2026-12-18**|**SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes**|Zhanbo Wang et.al.|[2612.30388](http://arxiv.org/abs/2612.30388)|null|
+|**2026-12-18**|**MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks**|Hao Wang et.al.|[2612.30384](http://arxiv.org/abs/2612.30384)|null|
+|**2026-12-18**|**AutoIR: Auto Research for Image Restoration with LLM Agents**|Zheyuan Li et.al.|[2612.30322](http://arxiv.org/abs/2612.30322)|null|
+|**2026-12-18**|**Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents**|Haoran Li et.al.|[2612.30302](http://arxiv.org/abs/2612.30302)|null|
+|**2026-12-18**|**What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies**|Sky Yang et.al.|[2612.30300](http://arxiv.org/abs/2612.30300)|null|
+|**2026-12-18**|**Written Under Policy, Executed Later: Tool-Written Files and What It Takes to Stop Them**|Xuechun Luo et.al.|[2612.30297](http://arxiv.org/abs/2612.30297)|null|
+|**2026-12-18**|**Code as Policies via Geometry-Conditioned Branching and Evolution**|Yuanlin Duan et.al.|[2612.30258](http://arxiv.org/abs/2612.30258)|null|
+|**2026-12-18**|**Parallax: Simulating Organizational AI Adoption Across Many Worlds**|Ernest Bitkivskij et.al.|[2612.30254](http://arxiv.org/abs/2612.30254)|null|
+|**2026-12-18**|**Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine**|Elias X. Huber et.al.|[2612.30233](http://arxiv.org/abs/2612.30233)|null|
+|**2026-12-18**|**Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks**|Harsh Patel et.al.|[2612.30224](http://arxiv.org/abs/2612.30224)|null|
+|**2026-12-18**|**Post-Synthesis Clock-Constraint Repair Using an LLM Agent**|Geuna Chang et.al.|[2612.30219](http://arxiv.org/abs/2612.30219)|null|
+|**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215](http://arxiv.org/abs/2612.30215)|null|
+|**2026-12-18**|**Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs**|Zhengyang Shan et.al.|[2612.30197](http://arxiv.org/abs/2612.30197)|null|
+|**2026-12-18**|**D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes**|Kaimin Mao et.al.|[2612.30171](http://arxiv.org/abs/2612.30171)|null|
+|**2026-12-18**|**BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?**|Junbo Wang et.al.|[2612.30162](http://arxiv.org/abs/2612.30162)|null|
+|**2026-12-18**|**GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration**|Chen Han et.al.|[2612.30161](http://arxiv.org/abs/2612.30161)|null|
+|**2026-12-18**|**Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents**|Apurba Bose et.al.|[2612.30153](http://arxiv.org/abs/2612.30153)|null|
 |**2026-12-17**|**DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language**|Xin Zhou et.al.|[2612.29442](http://arxiv.org/abs/2612.29442)|null|
 |**2026-12-17**|**FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation**|Qingle Liu et.al.|[2612.29424](http://arxiv.org/abs/2612.29424)|null|
 |**2026-12-17**|**AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?**|Hanoona Rasheed et.al.|[2612.29408](http://arxiv.org/abs/2612.29408)|null|
@@ -6286,7 +6306,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2024-01-30**|**A mechanism for discovering semantic relationships among agent communication protocols**|Idoia Berges et.al.|[2401.16216](http://arxiv.org/abs/2401.16216)|null|
 |**2024-01-23**|**Semantic Web Technology for Agent Communication Protocols**|Idoia Berges et.al.|[2401.11841](http://arxiv.org/abs/2401.11841)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Large Language Models
 
@@ -12447,12 +12467,32 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2023-09-06**|**Making Large Language Models Better Reasoners with Alignment**|Peiyi Wang et.al.|[2309.02144](http://arxiv.org/abs/2309.02144)|null|
 |**2023-06-27**|**Low-Rank Prune-And-Factorize for Language Model Compression**|Siyu Ren et.al.|[2306.14152](http://arxiv.org/abs/2306.14152)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Reinforcement Learning
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques**|Andreas Metzger et.al.|[2612.30534](http://arxiv.org/abs/2612.30534)|null|
+|**2026-12-18**|**Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes**|Xiaotian Nie et.al.|[2612.30517](http://arxiv.org/abs/2612.30517)|null|
+|**2026-12-18**|**JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems**|Litao Zhang et.al.|[2612.30503](http://arxiv.org/abs/2612.30503)|null|
+|**2026-12-18**|**Transient phases and memory effects in the noisy voter model with time-dependent rates**|Miguel Aguilar-Janita et.al.|[2612.30485](http://arxiv.org/abs/2612.30485)|null|
+|**2026-12-18**|**RIGI-1: Hill-Climbing Medicine**|Saikiran Akkapaka et.al.|[2612.30445](http://arxiv.org/abs/2612.30445)|null|
+|**2026-12-18**|**Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing**|Maciej Stępień et.al.|[2612.30428](http://arxiv.org/abs/2612.30428)|null|
+|**2026-12-18**|**Curriculum scheduled multi objective reinforcement learning with physical plausibility terms for structure based ligand design**|M. Ahmed Afzal et.al.|[2612.30414](http://arxiv.org/abs/2612.30414)|null|
+|**2026-12-18**|**COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation**|Shaojie Shi et.al.|[2612.30374](http://arxiv.org/abs/2612.30374)|null|
+|**2026-12-18**|**Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More**|Anna Rothenhaeusler et.al.|[2612.30369](http://arxiv.org/abs/2612.30369)|null|
+|**2026-12-18**|**Factored Q-Chunking**|Zecheng Zhu et.al.|[2612.30343](http://arxiv.org/abs/2612.30343)|null|
+|**2026-12-18**|**Geometric Berezinskii-Kosterlitz-Thouless Transition in Two-Sided Level Set Percolation of the Discrete Gaussian Free Field**|Shuo Wei et.al.|[2612.30316](http://arxiv.org/abs/2612.30316)|null|
+|**2026-12-18**|**Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks**|Geunje Cheon et.al.|[2612.30298](http://arxiv.org/abs/2612.30298)|null|
+|**2026-12-18**|**Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation**|Kevin Yang et.al.|[2612.30279](http://arxiv.org/abs/2612.30279)|null|
+|**2026-12-18**|**Post-Synthesis Clock-Constraint Repair Using an LLM Agent**|Geuna Chang et.al.|[2612.30219](http://arxiv.org/abs/2612.30219)|null|
+|**2026-12-18**|**WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents**|Yang Zhou et.al.|[2612.30215](http://arxiv.org/abs/2612.30215)|null|
+|**2026-12-18**|**MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay**|Leikun Liang et.al.|[2612.30181](http://arxiv.org/abs/2612.30181)|null|
+|**2026-12-18**|**D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes**|Kaimin Mao et.al.|[2612.30171](http://arxiv.org/abs/2612.30171)|null|
+|**2026-12-18**|**DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling**|Wentao Yang et.al.|[2612.30164](http://arxiv.org/abs/2612.30164)|null|
+|**2026-12-18**|**Harnessing Frontier Models for Closed-Loop Driving**|Rodrigue de Schaetzen et.al.|[2612.30158](http://arxiv.org/abs/2612.30158)|null|
+|**2026-12-18**|**Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning**|Guangming Lu et.al.|[2612.30147](http://arxiv.org/abs/2612.30147)|null|
 |**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Connor Dunlop et.al.|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
 |**2026-12-17**|**What Your Policy Cannot See: Robot Data Curation via Observability Estimation**|Tian Gao et.al.|[2612.29411](http://arxiv.org/abs/2612.29411)|null|
 |**2026-12-17**|**Curse of Corpus: Do Models Reason Beyond Counting and Composition?**|Subrata Ashe et.al.|[2612.29403](http://arxiv.org/abs/2612.29403)|null|
@@ -18533,7 +18573,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2019-11-14**|**Accelerating Training in Pommerman with Imitation and Reinforcement Learning**|Hardik Meisheri et.al.|[1911.04947](http://arxiv.org/abs/1911.04947)|null|
 |**2018-11-20**|**Modelling the Dynamic Joint Policy of Teammates with Attention Multi-agent DDPG**|Hangyu Mao et.al.|[1811.07029](http://arxiv.org/abs/1811.07029)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 Notes: 
 
