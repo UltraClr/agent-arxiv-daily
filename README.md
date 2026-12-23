@@ -21,6 +21,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation**|Minghui Guo et.al.|[2612.37753](http://arxiv.org/abs/2612.37753)|null|
+|**2026-12-22**|**FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation**|Zhiyang Chen et.al.|[2612.37731](http://arxiv.org/abs/2612.37731)|null|
+|**2026-12-22**|**PurpAgent: Integrating Security Reasoning into Coding Agents**|Yifeng Ding et.al.|[2612.37651](http://arxiv.org/abs/2612.37651)|null|
+|**2026-12-22**|**From Semblions to Language in the Motivated Emotional Mind Model**|Wieslaw L. Galus et.al.|[2612.37634](http://arxiv.org/abs/2612.37634)|null|
+|**2026-12-22**|**Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs**|Ryan Faulkner et.al.|[2612.37618](http://arxiv.org/abs/2612.37618)|null|
+|**2026-12-22**|**DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?**|Yuanyi Wang et.al.|[2612.37611](http://arxiv.org/abs/2612.37611)|null|
+|**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Bowen Li et.al.|[2612.37604](http://arxiv.org/abs/2612.37604)|null|
+|**2026-12-22**|**AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation**|Wangyu Feng et.al.|[2612.37602](http://arxiv.org/abs/2612.37602)|null|
+|**2026-12-22**|**Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning**|Shengda Fan et.al.|[2612.37570](http://arxiv.org/abs/2612.37570)|null|
+|**2026-12-22**|**Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents**|Heng You et.al.|[2612.37536](http://arxiv.org/abs/2612.37536)|null|
+|**2026-12-22**|**Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment**|Akshat Naik et.al.|[2612.37493](http://arxiv.org/abs/2612.37493)|null|
+|**2026-12-22**|**HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering**|Hanqi Su et.al.|[2612.37492](http://arxiv.org/abs/2612.37492)|null|
+|**2026-12-22**|**Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams**|Rongzhi Zhang et.al.|[2612.37485](http://arxiv.org/abs/2612.37485)|null|
+|**2026-12-22**|**Fast Machine Learning for Science: A Roadmap**|Javier Duarte et.al.|[2612.37467](http://arxiv.org/abs/2612.37467)|null|
+|**2026-12-22**|**AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills**|Xin Fei et.al.|[2612.37328](http://arxiv.org/abs/2612.37328)|null|
+|**2026-12-22**|**Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve**|Wenhao Dong et.al.|[2612.37318](http://arxiv.org/abs/2612.37318)|null|
+|**2026-12-22**|**World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis**|Ziyi Liu et.al.|[2612.37228](http://arxiv.org/abs/2612.37228)|null|
+|**2026-12-22**|**Agentic Robotic Ultrasound with an LLM Coding Agent**|Joonho Seo et.al.|[2612.37225](http://arxiv.org/abs/2612.37225)|null|
+|**2026-12-22**|**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**|Yufei Chen et.al.|[2612.37194](http://arxiv.org/abs/2612.37194)|null|
+|**2026-12-22**|**Absolute Continuity of Furstenberg Measures and Barycentric Subdivision**|Joshua Paik et.al.|[2612.37168](http://arxiv.org/abs/2612.37168)|null|
 |**2026-12-21**|**Omni-Agent: Harnessing Agents for Any Modality**|Hao Fei et.al.|[2612.35524](http://arxiv.org/abs/2612.35524)|null|
 |**2026-12-21**|**Agentic Nanoindentation**|Vivek Chawla et.al.|[2612.35516](http://arxiv.org/abs/2612.35516)|null|
 |**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514](http://arxiv.org/abs/2612.35514)|null|
@@ -6352,6 +6372,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE**|Chongjun Tu et.al.|[2612.37744](http://arxiv.org/abs/2612.37744)|null|
+|**2026-12-22**|**Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking**|Zeyuan Yang et.al.|[2612.37717](http://arxiv.org/abs/2612.37717)|null|
+|**2026-12-22**|**Frontier Models are Strong Closed-Loop Drivers**|Liangyu Zhong et.al.|[2612.37685](http://arxiv.org/abs/2612.37685)|null|
+|**2026-12-22**|**OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths**|Lorenzo Benedetti et.al.|[2612.37670](http://arxiv.org/abs/2612.37670)|null|
+|**2026-12-22**|**Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games**|Dylan Bouchard et.al.|[2612.37656](http://arxiv.org/abs/2612.37656)|null|
+|**2026-12-22**|**PurpAgent: Integrating Security Reasoning into Coding Agents**|Yifeng Ding et.al.|[2612.37651](http://arxiv.org/abs/2612.37651)|null|
+|**2026-12-22**|**About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents**|Dimitri Staufer et.al.|[2612.37647](http://arxiv.org/abs/2612.37647)|null|
+|**2026-12-22**|**Do LLM Debaters Mention the Votes That Change Their Answers?**|Yaroslav Rogoza et.al.|[2612.37633](http://arxiv.org/abs/2612.37633)|null|
+|**2026-12-22**|**AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference**|Hung-Chun Lin et.al.|[2612.37607](http://arxiv.org/abs/2612.37607)|null|
+|**2026-12-22**|**Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees**|Ren Yin et.al.|[2612.37605](http://arxiv.org/abs/2612.37605)|null|
+|**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Bowen Li et.al.|[2612.37604](http://arxiv.org/abs/2612.37604)|null|
+|**2026-12-22**|**Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning**|Shengda Fan et.al.|[2612.37570](http://arxiv.org/abs/2612.37570)|null|
+|**2026-12-22**|**Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible**|Xinjie Zhao et.al.|[2612.37566](http://arxiv.org/abs/2612.37566)|null|
+|**2026-12-22**|**Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training**|Andrea Miele et.al.|[2612.37545](http://arxiv.org/abs/2612.37545)|null|
+|**2026-12-22**|**A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis**|Benhou Xiang et.al.|[2612.37520](http://arxiv.org/abs/2612.37520)|null|
+|**2026-12-22**|**Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents**|Fabio Giampaolo et.al.|[2612.37502](http://arxiv.org/abs/2612.37502)|null|
+|**2026-12-22**|**HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering**|Hanqi Su et.al.|[2612.37492](http://arxiv.org/abs/2612.37492)|null|
+|**2026-12-22**|**Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams**|Rongzhi Zhang et.al.|[2612.37485](http://arxiv.org/abs/2612.37485)|null|
+|**2026-12-22**|**Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization**|Sicheng Zhao et.al.|[2612.37458](http://arxiv.org/abs/2612.37458)|null|
+|**2026-12-22**|**Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services**|Thuan Van Le et.al.|[2612.37445](http://arxiv.org/abs/2612.37445)|null|
 |**2026-12-22**|**Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises**|AX Future Technology Institute et.al.|[2612.37199](http://arxiv.org/abs/2612.37199)|null|
 |**2026-12-22**|**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**|Yufei Chen et.al.|[2612.37194](http://arxiv.org/abs/2612.37194)|null|
 |**2026-12-22**|**Guardrails against herding and oscillation of large language model home energy agents in IoT demand response**|Hanwen Zhang et.al.|[2612.37185](http://arxiv.org/abs/2612.37185)|null|
@@ -12573,6 +12613,25 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction**|Robin Courant et.al.|[2612.37736](http://arxiv.org/abs/2612.37736)|null|
+|**2026-12-22**|**$\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au**|Bryce T. Bolin et.al.|[2612.37733](http://arxiv.org/abs/2612.37733)|null|
+|**2026-12-22**|**Approximation of deterministic mean field games with state constraints**|Justina Gianatti et.al.|[2612.37710](http://arxiv.org/abs/2612.37710)|null|
+|**2026-12-22**|**Learning Conditional and Joint Transmitter Placement from City Maps**|Çağkan Yapar et.al.|[2612.37681](http://arxiv.org/abs/2612.37681)|null|
+|**2026-12-22**|**The Isometric Classification of $c_{0,\mathcal F}$**|Mengxin Sun et.al.|[2612.37597](http://arxiv.org/abs/2612.37597)|null|
+|**2026-12-22**|**Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning**|Shengda Fan et.al.|[2612.37570](http://arxiv.org/abs/2612.37570)|null|
+|**2026-12-22**|**Complex-Plane Resonance Statistics Reveal Hidden Time-Reversal Symmetry Breaking in Open Chaotic Systems**|Afshin Akhshani et.al.|[2612.37557](http://arxiv.org/abs/2612.37557)|null|
+|**2026-12-22**|**Count thresholds for discriminating Kubo, exchange and anharmonic dephasing from spontaneous line shapes**|Gustavo Ramon Silva da Conceição et.al.|[2612.37552](http://arxiv.org/abs/2612.37552)|null|
+|**2026-12-22**|**Value Anchored Reinforcement Learning in Many-Agent Systems**|Bikramjit Banerjee et.al.|[2612.37546](http://arxiv.org/abs/2612.37546)|null|
+|**2026-12-22**|**Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training**|Andrea Miele et.al.|[2612.37545](http://arxiv.org/abs/2612.37545)|null|
+|**2026-12-22**|**Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents**|Heng You et.al.|[2612.37536](http://arxiv.org/abs/2612.37536)|null|
+|**2026-12-22**|**Robust estimation of energy eigenvalues from the Hamiltonian**|Martí Rovira et.al.|[2612.37505](http://arxiv.org/abs/2612.37505)|null|
+|**2026-12-22**|**AURA: An Autonomous Retouching Agent with Photographic Visual Thinking**|Shuaizheng Liu et.al.|[2612.37436](http://arxiv.org/abs/2612.37436)|null|
+|**2026-12-22**|**Only Time Can Tell: Zero-Frequency vs. Equal-Time Magnetic Correlations in the Triangular Lattice Fermi-Hubbard model and Cold Atoms Simulators**|M. O. Malcolms et.al.|[2612.37406](http://arxiv.org/abs/2612.37406)|null|
+|**2026-12-22**|**Monte Carlo Estimation of Earliest Activation Sites and Scar Assessment in Electrocardiographic Imaging**|Luc de Montella et.al.|[2612.37371](http://arxiv.org/abs/2612.37371)|null|
+|**2026-12-22**|**Quantum circuit compilation as learned control of atom world lines**|Hyejin Kim et.al.|[2612.37364](http://arxiv.org/abs/2612.37364)|null|
+|**2026-12-22**|**Reusing Stochastic Models: Path Experts, Their Interaction, and Competing Instantons**|Michael Chertkov et.al.|[2612.37301](http://arxiv.org/abs/2612.37301)|null|
+|**2026-12-22**|**Agentic Robotic Ultrasound with an LLM Coding Agent**|Joonho Seo et.al.|[2612.37225](http://arxiv.org/abs/2612.37225)|null|
+|**2026-12-22**|**The Apollo parton shower for hadron collisions**|Christian T. Preuss et.al.|[2612.37205](http://arxiv.org/abs/2612.37205)|null|
 |**2026-12-22**|**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**|Yufei Chen et.al.|[2612.37194](http://arxiv.org/abs/2612.37194)|null|
 |**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Yuxuan Xiao et.al.|[2612.37085](http://arxiv.org/abs/2612.37085)|null|
 |**2026-12-22**|**Modeling Zeros, Positive values, and Heavy Tails: A Zero-Adjusted Gamma-Pareto Regression Approach**|Rohan Hemant Chhatre et.al.|[2612.36967](http://arxiv.org/abs/2612.36967)|null|
