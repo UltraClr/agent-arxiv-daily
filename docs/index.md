@@ -3,7 +3,7 @@ layout: default
 ---
 
 # Agent Research Papers
-### Automatically Updated on 2026.12.22
+### Automatically Updated on 2026.12.23
 Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Autonomous Agent`,`LLM Agent`
 
 > If you have any other keywords, please feel free to let us know :) 
@@ -6345,6 +6345,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises**|AX Future Technology Institute et.al.|[2612.37199](http://arxiv.org/abs/2612.37199)|null|
+|**2026-12-22**|**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**|Yufei Chen et.al.|[2612.37194](http://arxiv.org/abs/2612.37194)|null|
+|**2026-12-22**|**Guardrails against herding and oscillation of large language model home energy agents in IoT demand response**|Hanwen Zhang et.al.|[2612.37185](http://arxiv.org/abs/2612.37185)|null|
+|**2026-12-22**|**Mode-Avoiding Unlearning via Negative-Order Rényi Divergence**|Efstratios Zaradoukas et.al.|[2612.37178](http://arxiv.org/abs/2612.37178)|null|
+|**2026-12-22**|**KV Thickets: Task Experts from Random Prefix-Cache Perturbations**|Liyao Wu et.al.|[2612.37173](http://arxiv.org/abs/2612.37173)|null|
+|**2026-12-22**|**Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?**|Lidong Zou et.al.|[2612.37119](http://arxiv.org/abs/2612.37119)|null|
+|**2026-12-22**|**When the Rule Is Clear but the Case Isn't: How User Claims Shape LLM Advice**|Jennifer Hsia et.al.|[2612.37107](http://arxiv.org/abs/2612.37107)|null|
+|**2026-12-22**|**RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning**|Zhengyi Lu et.al.|[2612.37097](http://arxiv.org/abs/2612.37097)|null|
+|**2026-12-22**|**Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha**|Yicheng Xing et.al.|[2612.37091](http://arxiv.org/abs/2612.37091)|null|
+|**2026-12-22**|**Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving**|Yicheng Xing et.al.|[2612.37069](http://arxiv.org/abs/2612.37069)|null|
+|**2026-12-22**|**Code Review Comment Smells: Bridging Context-Aware LLM Classification and Practitioner Perspectives**|Şükrü Eren Gökırmak et.al.|[2612.37066](http://arxiv.org/abs/2612.37066)|null|
+|**2026-12-22**|**Weighing the scales: Language models as judges of regulatory impact assessments**|Maxwell Wegelin Sarmento de Carvalho et.al.|[2612.37043](http://arxiv.org/abs/2612.37043)|null|
+|**2026-12-22**|**TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation**|Jiawen Wen et.al.|[2612.37035](http://arxiv.org/abs/2612.37035)|null|
+|**2026-12-22**|**One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement**|Paul-Peter Arslan et.al.|[2612.37014](http://arxiv.org/abs/2612.37014)|null|
+|**2026-12-22**|**S3C2 Summit 2026-02: Industry Secure Supply Chain Summit**|Ranindya Paramitha et.al.|[2612.37007](http://arxiv.org/abs/2612.37007)|null|
+|**2026-12-22**|**Bias-Optimal Neural Universal Search With Large Language Models**|Jürgen Schmidhuber et.al.|[2612.37003](http://arxiv.org/abs/2612.37003)|null|
+|**2026-12-22**|**Looping Can Improve LLM Self-Assessment**|Shiyu Ni et.al.|[2612.36998](http://arxiv.org/abs/2612.36998)|null|
+|**2026-12-22**|**Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation**|Jihun Kim et.al.|[2612.36975](http://arxiv.org/abs/2612.36975)|null|
+|**2026-12-22**|**CoRE: Training-Free Failure Detection for Zero-Shot Vision-Language Models**|Minjeong Kim et.al.|[2612.36964](http://arxiv.org/abs/2612.36964)|null|
+|**2026-12-22**|**VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality**|Seungmin Baek et.al.|[2612.36913](http://arxiv.org/abs/2612.36913)|null|
 |**2026-12-21**|**OmegaLoop: Towards Scalable Deep Looping in Language Models**|Jingbo Zhou et.al.|[2612.35519](http://arxiv.org/abs/2612.35519)|null|
 |**2026-12-21**|**Agentic Nanoindentation**|Vivek Chawla et.al.|[2612.35516](http://arxiv.org/abs/2612.35516)|null|
 |**2026-12-21**|**Signals and Limits of Black-Box Text Watermark Detection**|Haonan Huang et.al.|[2612.35509](http://arxiv.org/abs/2612.35509)|null|
@@ -12544,6 +12564,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent**|Yufei Chen et.al.|[2612.37194](http://arxiv.org/abs/2612.37194)|null|
+|**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Yuxuan Xiao et.al.|[2612.37085](http://arxiv.org/abs/2612.37085)|null|
+|**2026-12-22**|**Modeling Zeros, Positive values, and Heavy Tails: A Zero-Adjusted Gamma-Pareto Regression Approach**|Rohan Hemant Chhatre et.al.|[2612.36967](http://arxiv.org/abs/2612.36967)|null|
+|**2026-12-22**|**Robust Bayesian Inference for ODE Models using Energy Score Informed Power Posteriors**|Jiamin Xu et.al.|[2612.36915](http://arxiv.org/abs/2612.36915)|null|
+|**2026-12-22**|**Learning to Surpass: Training Tool-Using Agents with Anchored Feedback**|John Gkountouras et.al.|[2612.36912](http://arxiv.org/abs/2612.36912)|null|
+|**2026-12-22**|**Accurate fermion nodes in diffusion Monte Carlo from a thousand parameters**|M. D. Towler et.al.|[2612.36854](http://arxiv.org/abs/2612.36854)|null|
+|**2026-12-22**|**Bootstrap-Free Inference for Clone-Censor-Weight Analyses**|Tobias Lindhardt Overgaard et.al.|[2612.36834](http://arxiv.org/abs/2612.36834)|null|
+|**2026-12-22**|**Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning**|Jiaxin Guo et.al.|[2612.36829](http://arxiv.org/abs/2612.36829)|null|
+|**2026-12-22**|**PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing**|Diego Cajaraville-Aboy et.al.|[2612.36821](http://arxiv.org/abs/2612.36821)|null|
+|**2026-12-22**|**A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents**|Guokai Chen et.al.|[2612.36782](http://arxiv.org/abs/2612.36782)|null|
+|**2026-12-22**|**The solution to Ul'yanov's problem on rearrangements of Fourier series**|K. Castillo et.al.|[2612.36759](http://arxiv.org/abs/2612.36759)|null|
+|**2026-12-22**|**Pulsars in Globular Clusters**|Grzegorz Wiktorowicz et.al.|[2612.36751](http://arxiv.org/abs/2612.36751)|null|
+|**2026-12-22**|**Phase Diagram of the two- Dimensional Random Site Coulomb glass Model**|Narendra Chhetri et.al.|[2612.36744](http://arxiv.org/abs/2612.36744)|null|
+|**2026-12-22**|**Barrier strategies in discounted and ergodic singular control problems**|Harto Saarinen et.al.|[2612.36739](http://arxiv.org/abs/2612.36739)|null|
+|**2026-12-22**|**Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning**|Augusto B. Corrêa et.al.|[2612.36734](http://arxiv.org/abs/2612.36734)|null|
+|**2026-12-22**|**Break the Chain, Gain a Margin: A Theory of Multi-Step Reasoning in LLMs**|Elham Ghanbari et.al.|[2612.36729](http://arxiv.org/abs/2612.36729)|null|
+|**2026-12-22**|**Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization**|Zenian Liang et.al.|[2612.36710](http://arxiv.org/abs/2612.36710)|null|
+|**2026-12-22**|**GPU Infrastructure for Variational Monte Carlo of Tensor Network States**|Jia-Lin Chen et.al.|[2612.36677](http://arxiv.org/abs/2612.36677)|null|
+|**2026-12-22**|**Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments**|Lufeng Xu et.al.|[2612.36621](http://arxiv.org/abs/2612.36621)|null|
+|**2026-12-22**|**ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting**|Kexin Chen et.al.|[2612.36620](http://arxiv.org/abs/2612.36620)|null|
 |**2026-12-21**|**Peccei-Quinn Symmetry Restoration During Inflation**|Seung J. Lee et.al.|[2612.35521](http://arxiv.org/abs/2612.35521)|null|
 |**2026-12-21**|**Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty**|Anxing Xiao et.al.|[2612.35510](http://arxiv.org/abs/2612.35510)|null|
 |**2026-12-21**|**Noncommutative curvature and phase structure: an exactly solvable quartic matrix model**|Dragan Prekrat et.al.|[2612.35490](http://arxiv.org/abs/2612.35490)|null|
