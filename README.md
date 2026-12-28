@@ -6444,7 +6444,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-23**|**Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits**|Shuchismita Biswas et.al.|[2612.39663](http://arxiv.org/abs/2612.39663)|null|
 |**2026-12-23**|**From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition**|Kevin McNamara et.al.|[2612.39655](http://arxiv.org/abs/2612.39655)|null|
 |**2026-12-23**|**SPAR: Learning VLM Risk from Structured Peer Agreement**|Yuyang Liu et.al.|[2612.39637](http://arxiv.org/abs/2612.39637)|null|
-|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**| Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
+|**2026-12-23**|**Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence**|Venus Team et.al.|[2612.39625](http://arxiv.org/abs/2612.39625)|null|
 |**2026-12-23**|**Polyphase Looped Language Models**|Zekun Wang et.al.|[2612.39608](http://arxiv.org/abs/2612.39608)|null|
 |**2026-12-23**|**Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning**|Eran Nahum et.al.|[2612.39602](http://arxiv.org/abs/2612.39602)|null|
 |**2026-12-23**|**SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models**|San Kim et.al.|[2612.39601](http://arxiv.org/abs/2612.39601)|null|
@@ -6502,9 +6502,9 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-21**|**NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates**|Fayuan Leng et.al.|[2612.35468](http://arxiv.org/abs/2612.35468)|null|
 |**2026-12-21**|**Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models**|Roy Abel et.al.|[2612.35462](http://arxiv.org/abs/2612.35462)|null|
 |**2026-12-21**|**The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation**|Max Prior et.al.|[2612.35459](http://arxiv.org/abs/2612.35459)|null|
-|**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**| Sharpa et.al.|[2612.35449](http://arxiv.org/abs/2612.35449)|null|
+|**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Sharpa et.al.|[2612.35449](http://arxiv.org/abs/2612.35449)|null|
 |**2026-12-21**|**Ordinal Axes in the Geometry of Ordered Categorical Knowledge in LLMs**|Marco F. da Silva et.al.|[2612.35440](http://arxiv.org/abs/2612.35440)|null|
-|**2026-12-21**|**Intellect-4**| Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
+|**2026-12-21**|**Intellect-4**|Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
 |**2026-12-21**|**Local heights on non-split Cartan modular curves**|Jennifer S. Balakrishnan et.al.|[2612.35425](http://arxiv.org/abs/2612.35425)|null|
 |**2026-12-21**|**Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks**|Jingwu Tang et.al.|[2612.35406](http://arxiv.org/abs/2612.35406)|null|
 |**2026-12-21**|**Agentic AI in System Identification: An Extensive Benchmark Study**|Matteo Rufolo et.al.|[2612.35346](http://arxiv.org/abs/2612.35346)|null|
@@ -12779,7 +12779,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-21**|**When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space**|Baiyang Dai et.al.|[2612.35476](http://arxiv.org/abs/2612.35476)|null|
 |**2026-12-21**|**Statistical and numerical precision for scaling classical IQP training on GPUs**|Oriol Balló-Gimbernat et.al.|[2612.35464](http://arxiv.org/abs/2612.35464)|null|
 |**2026-12-21**|**SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy**|Kevin Zhang et.al.|[2612.35441](http://arxiv.org/abs/2612.35441)|null|
-|**2026-12-21**|**Intellect-4**| Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
+|**2026-12-21**|**Intellect-4**|Prime Intellect Team et.al.|[2612.35428](http://arxiv.org/abs/2612.35428)|null|
 |**2026-12-21**|**Condensations of $C_p(X)$ and $C_p^*(X)$ onto Banach Spaces and Borel Regularity of Their Inverses**|Jerzy Kąkol et.al.|[2612.35407](http://arxiv.org/abs/2612.35407)|null|
 |**2026-12-21**|**Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks**|Jingwu Tang et.al.|[2612.35406](http://arxiv.org/abs/2612.35406)|null|
 |**2026-12-21**|**Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents**|Congsheng Xu et.al.|[2612.35350](http://arxiv.org/abs/2612.35350)|null|
@@ -12788,7 +12788,7 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 |**2026-12-21**|**Event-Anchored Arrival-Time Quantum Random Number Generation Using Correlated Photon Pairs**|Kaan Orhan et.al.|[2612.35235](http://arxiv.org/abs/2612.35235)|null|
 |**2026-12-21**|**Monitoring Reward Hacking in Preference Training and Coding RL**|Eric Ye et.al.|[2612.35224](http://arxiv.org/abs/2612.35224)|null|
 |**2026-12-21**|**The origin of NGC 1841: accretion versus in-situ tidal scattering in the Large Magellanic Cloud**|Andés E. Piatti et.al.|[2612.35216](http://arxiv.org/abs/2612.35216)|null|
-|**2026-12-21**|**UniRL: A Unified Framework for Generative Reinforcement Learning**| UniRL Team et.al.|[2612.35213](http://arxiv.org/abs/2612.35213)|null|
+|**2026-12-21**|**UniRL: A Unified Framework for Generative Reinforcement Learning**|UniRL Team et.al.|[2612.35213](http://arxiv.org/abs/2612.35213)|null|
 |**2026-12-21**|**TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation**|Jiarui Zhang et.al.|[2612.35191](http://arxiv.org/abs/2612.35191)|null|
 |**2026-12-21**|**Contrastive Self-Distillation from User Feedback**|Changyue Wang et.al.|[2612.35151](http://arxiv.org/abs/2612.35151)|null|
 |**2026-12-21**|**Hydra: Scaling Multi-Agent Reinforcement Learning for Research**|Arnav Gudibande et.al.|[2612.35149](http://arxiv.org/abs/2612.35149)|null|
