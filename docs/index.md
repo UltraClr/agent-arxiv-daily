@@ -16,6 +16,14 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach**|Ruiyang Huang et.al.|[2612.51150](http://arxiv.org/abs/2612.51150)|null|
+|**2026-12-31**|**A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives**|Hung-Nghiep Tran et.al.|[2612.51111](http://arxiv.org/abs/2612.51111)|null|
+|**2026-12-31**|**Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents**|Qingxiang Zhu et.al.|[2612.51095](http://arxiv.org/abs/2612.51095)|null|
+|**2026-12-31**|**PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments**|Zheng Jiang et.al.|[2612.51073](http://arxiv.org/abs/2612.51073)|null|
+|**2026-12-31**|**Peacodec: Automatic Compressor Discovery with AI**|Dongyin Hu et.al.|[2612.51042](http://arxiv.org/abs/2612.51042)|null|
+|**2026-12-31**|**SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents**|Haoran Luo et.al.|[2612.51000](http://arxiv.org/abs/2612.51000)|null|
+|**2026-12-31**|**Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives**|Animesh Shaw et.al.|[2612.50997](http://arxiv.org/abs/2612.50997)|null|
+|**2026-12-31**|**On-the-go Personalization in Low-Vision AR Headsets with AI Agents**|Hrishikesh Haritas et.al.|[2612.50993](http://arxiv.org/abs/2612.50993)|null|
 |**2026-12-31**|**Capabilities and limits of AI agents in optical research**|Wenhao Li et.al.|[2612.50918](http://arxiv.org/abs/2612.50918)|null|
 |**2026-12-31**|**When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use**|Jun Zhang et.al.|[2612.50914](http://arxiv.org/abs/2612.50914)|null|
 |**2026-12-31**|**Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents**|Gaole He et.al.|[2612.50913](http://arxiv.org/abs/2612.50913)|null|
@@ -6493,6 +6501,26 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior**|Samarth Raina et.al.|[2612.51184](http://arxiv.org/abs/2612.51184)|null|
+|**2026-12-31**|**Cross-solver multibody modelling and verification with language-model agents**|Zhilu Qi et.al.|[2612.51172](http://arxiv.org/abs/2612.51172)|null|
+|**2026-12-31**|**Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach**|Ruiyang Huang et.al.|[2612.51150](http://arxiv.org/abs/2612.51150)|null|
+|**2026-12-31**|**Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning**|Zixiang Xu et.al.|[2612.51117](http://arxiv.org/abs/2612.51117)|null|
+|**2026-12-31**|**Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading**|Ziyang Xu et.al.|[2612.51113](http://arxiv.org/abs/2612.51113)|null|
+|**2026-12-31**|**Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory**|Oliver Zahn et.al.|[2612.51103](http://arxiv.org/abs/2612.51103)|null|
+|**2026-12-31**|**Deductive Numerics: Mathematical Reasoning as a Computational Resource**|Michael Feischl et.al.|[2612.51102](http://arxiv.org/abs/2612.51102)|null|
+|**2026-12-31**|**Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer**|Shivesh Rane et.al.|[2612.51096](http://arxiv.org/abs/2612.51096)|null|
+|**2026-12-31**|**Understanding the Principles and Techniques of Efficient LLM Inference**|Zhenyu Wang et.al.|[2612.51084](http://arxiv.org/abs/2612.51084)|null|
+|**2026-12-31**|**The Weight of Intelligence: How Many Experts Does a Robot Need?**|Zaijia Yang et.al.|[2612.51082](http://arxiv.org/abs/2612.51082)|null|
+|**2026-12-31**|**TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations**|Chang Su et.al.|[2612.51071](http://arxiv.org/abs/2612.51071)|null|
+|**2026-12-31**|**Sharp energy estimates for the elastic confinement problem**|Sergio Conti et.al.|[2612.51065](http://arxiv.org/abs/2612.51065)|null|
+|**2026-12-31**|**SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding**|Rayane Bencharef et.al.|[2612.51009](http://arxiv.org/abs/2612.51009)|null|
+|**2026-12-31**|**SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents**|Haoran Luo et.al.|[2612.51000](http://arxiv.org/abs/2612.51000)|null|
+|**2026-12-31**|**Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives**|Animesh Shaw et.al.|[2612.50997](http://arxiv.org/abs/2612.50997)|null|
+|**2026-12-31**|**On-the-go Personalization in Low-Vision AR Headsets with AI Agents**|Hrishikesh Haritas et.al.|[2612.50993](http://arxiv.org/abs/2612.50993)|null|
+|**2026-12-31**|**Neural Space Programming: Compiling Natural Language into Biological Neural System**|Yuxiang Wei et.al.|[2612.50985](http://arxiv.org/abs/2612.50985)|null|
+|**2026-12-31**|**Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores**|Hongwei Zhang et.al.|[2612.50984](http://arxiv.org/abs/2612.50984)|null|
+|**2026-12-31**|**Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving**|Johnson Umeike et.al.|[2612.50965](http://arxiv.org/abs/2612.50965)|null|
+|**2026-12-31**|**Cut without warning: long inputs erase safety rules in local language model programs**|Stanley Nwakamma et.al.|[2612.50961](http://arxiv.org/abs/2612.50961)|null|
 |**2026-12-31**|**Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?**|Yuyang Zhang et.al.|[2612.50934](http://arxiv.org/abs/2612.50934)|null|
 |**2026-12-31**|**More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy**|Xingyi Li et.al.|[2612.50908](http://arxiv.org/abs/2612.50908)|null|
 |**2026-12-31**|**Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant**|Ch ASV Raghavendra Rao et.al.|[2612.50885](http://arxiv.org/abs/2612.50885)|null|
@@ -12872,6 +12900,16 @@ Current Search Keywords: `Agent`,`Multi-Agent`,`Tool Learning`,`Agent RL`,`Auton
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model**|Florian Bourgey et.al.|[2612.51177](http://arxiv.org/abs/2612.51177)|null|
+|**2026-12-31**|**High-dimensional Bayesian Inversion with Black-box Simulators**|Dhruv V. Patel et.al.|[2612.51164](http://arxiv.org/abs/2612.51164)|null|
+|**2026-12-31**|**Conditional Value-at-Risk Information Gain for Risk-Aware Bayesian Optimal Experimental Design**|Ellen Meyer et.al.|[2612.51162](http://arxiv.org/abs/2612.51162)|null|
+|**2026-12-31**|**Optimal fermionic overlap estimation without classical shadows**|Aaron Fitzpatrick et.al.|[2612.51129](http://arxiv.org/abs/2612.51129)|null|
+|**2026-12-31**|**Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading**|Ziyang Xu et.al.|[2612.51113](http://arxiv.org/abs/2612.51113)|null|
+|**2026-12-31**|**Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer**|Shivesh Rane et.al.|[2612.51096](http://arxiv.org/abs/2612.51096)|null|
+|**2026-12-31**|**Dry or Wet? A Model Study of the Effect of a Water Film on a Skipping Stone**|Dawid Hanrahan et.al.|[2612.51074](http://arxiv.org/abs/2612.51074)|null|
+|**2026-12-31**|**CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation**|Ruturaj S. Sambhus et.al.|[2612.51062](http://arxiv.org/abs/2612.51062)|null|
+|**2026-12-31**|**OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning**|Haoran Luo et.al.|[2612.50992](http://arxiv.org/abs/2612.50992)|null|
+|**2026-12-31**|**Neural Space Programming: Compiling Natural Language into Biological Neural System**|Yuxiang Wei et.al.|[2612.50985](http://arxiv.org/abs/2612.50985)|null|
 |**2026-12-31**|**Projected performance of the upgraded prototype Schwarzschild-Couder Telescope**|Miguel Escobar Godoy et.al.|[2612.50932](http://arxiv.org/abs/2612.50932)|null|
 |**2026-12-31**|**CAPRE: Counterfactual-Augmented Path-Based Reasoning for Extrapolative Link Prediction on Temporal Knowledge Graphs**|Dang Huynh et.al.|[2612.50890](http://arxiv.org/abs/2612.50890)|null|
 |**2026-12-31**|**GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections**|Ashraful Alam Khan et.al.|[2612.50878](http://arxiv.org/abs/2612.50878)|null|
